@@ -5,4 +5,4 @@
 
 ## Main
 * **[🏡 Home](https://github.com/help-for-all/documentation/wiki)**
-* **[🏗️ Epics](https://github.com/help-for-all/documentation/wiki/Epics)**
+* **[🏗️ Epics](https://github.com/help-for-all/documentation/wiki/Epics-ru-RU)**
